@@ -3,13 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Weeknight Kitchen</title>
+<meta name="description" content="HearthLedger — a household budget site that works: track every expense, plan the month, grow savings goals and check the maths, all with real rupiah figures.">
+<title>HearthLedger — Household Budget</title>
 <link rel="stylesheet" href="style.css">
 <script type="module" src="main.js"></script>
 </head>
 <body>
-<header><a href="#/">Weeknight Kitchen</a></header>
+<header class="site-header">
+  <a class="brand" href="#/"><span class="brand-mark">H</span> HearthLedger</a>
+  <nav aria-label="Main pages">
+    <a href="#/">Dashboard</a>
+    <a href="#/tracker">Expense Tracker</a>
+    <a href="#/planner">Budget Planner</a>
+    <a href="#/savings">Savings</a>
+    <a href="#/calculator">Calculator</a>
+    <a href="#/guide">Guides</a>
+  </nav>
+</header>
 <main id="app"></main>
-<footer>Six recipes for busy evenings.</footer>
+<footer>
+  <p><strong>HearthLedger</strong> — a household budget planner for one family in Bekasi, built to be used, not admired.
+  Every figure on this site is real arithmetic from the family’s own tracker; change a number and the whole site follows.</p>
+  <p>Your numbers stay in your browser (local storage on this device) — nothing is sent anywhere, because the site never talks to a server at all.</p>
+</footer>
 </body>
 </html>
